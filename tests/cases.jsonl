@@ -48,3 +48,4 @@
 {"name":"rename-Backlog-Low-unicode","action":"rename","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"Low"}}
 {"name":"rename-Backlog-Low-punctuation","action":"rename","body":{"title":"Sam's <release> & QA","stage":"Backlog","priority":"Low"}}
 {"name":"rename-Backlog-Low-minimum","action":"rename","body":{"title":"A","stage":"Backlog","priority":"Low"}}
+{"name":"isolate-Backlog-Low-trim","action":"isolate","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"Low"}}
