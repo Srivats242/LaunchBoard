@@ -1,8 +1,12 @@
 # LaunchBoard
 
-**[Open the browser demo](https://srivats242.github.io/LaunchBoard/)**
+**[Live demo on Render](https://launchboard-2wk7.onrender.com/)** · [GitHub Pages backup](https://srivats242.github.io/LaunchBoard/)
 
-Plan a release with a React board. Add tasks, filter by title, edit names and move tasks through Backlog, Active and Done. The public preview runs in guest mode with tab storage.
+Try the guest board or sign in for a separate workspace. Use demo data only. The server can reset accounts and tasks when it restarts. The backup saves guest tasks in the current tab.
+
+The free Render service may take about a minute to wake up. Use the backup for immediate access.
+
+Plan a release with a React board. Add tasks, filter by title, edit names and move tasks through Backlog, Active and Done.
 
 ## How it works
 
