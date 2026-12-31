@@ -94,3 +94,4 @@
 {"name":"isolate-Active-Normal-punctuation","action":"isolate","body":{"title":"Sam's <release> & QA","stage":"Active","priority":"Normal"}}
 {"name":"isolate-Active-Normal-minimum","action":"isolate","body":{"title":"A","stage":"Active","priority":"Normal"}}
 {"name":"validate-Active-Normal-trim","action":"validate","body":{"title":"   Prepare demo   ","stage":"Active","priority":"Normal"}}
+{"name":"validate-Active-Normal-maximum","action":"validate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Active","priority":"Normal"}}
