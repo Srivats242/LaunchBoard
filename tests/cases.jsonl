@@ -45,3 +45,4 @@
 {"name":"move-Backlog-Low-minimum","action":"move","body":{"title":"A","stage":"Backlog","priority":"Low"}}
 {"name":"rename-Backlog-Low-trim","action":"rename","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"Low"}}
 {"name":"rename-Backlog-Low-maximum","action":"rename","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Backlog","priority":"Low"}}
+{"name":"rename-Backlog-Low-unicode","action":"rename","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"Low"}}
