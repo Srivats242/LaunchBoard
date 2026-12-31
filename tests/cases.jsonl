@@ -86,3 +86,4 @@
 {"name":"rename-Active-Normal-trim","action":"rename","body":{"title":"   Prepare demo   ","stage":"Active","priority":"Normal"}}
 {"name":"rename-Active-Normal-maximum","action":"rename","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Active","priority":"Normal"}}
 {"name":"rename-Active-Normal-unicode","action":"rename","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Active","priority":"Normal"}}
+{"name":"rename-Active-Normal-punctuation","action":"rename","body":{"title":"Sam's <release> & QA","stage":"Active","priority":"Normal"}}
