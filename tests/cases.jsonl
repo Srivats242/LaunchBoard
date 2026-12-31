@@ -39,3 +39,4 @@
 {"name":"validate-Backlog-Normal-punctuation","action":"validate","body":{"title":"Sam's <release> & QA","stage":"Backlog","priority":"Normal"}}
 {"name":"validate-Backlog-Normal-minimum","action":"validate","body":{"title":"A","stage":"Backlog","priority":"Normal"}}
 {"name":"move-Backlog-Low-trim","action":"move","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"Low"}}
+{"name":"move-Backlog-Low-maximum","action":"move","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Backlog","priority":"Low"}}
