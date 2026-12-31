@@ -26,3 +26,4 @@
 {"name":"rename-Backlog-Normal-trim","action":"rename","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"Normal"}}
 {"name":"rename-Backlog-Normal-maximum","action":"rename","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Backlog","priority":"Normal"}}
 {"name":"rename-Backlog-Normal-unicode","action":"rename","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"Normal"}}
+{"name":"rename-Backlog-Normal-punctuation","action":"rename","body":{"title":"Sam's <release> & QA","stage":"Backlog","priority":"Normal"}}
