@@ -173,3 +173,4 @@
 {"name":"isolate-Done-Low-unicode","action":"isolate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Done","priority":"Low"}}
 {"name":"isolate-Done-Low-punctuation","action":"isolate","body":{"title":"Sam's <release> & QA","stage":"Done","priority":"Low"}}
 {"name":"isolate-Done-Low-minimum","action":"isolate","body":{"title":"A","stage":"Done","priority":"Low"}}
+{"name":"validate-Done-Low-trim","action":"validate","body":{"title":"   Prepare demo   ","stage":"Done","priority":"Low"}}
