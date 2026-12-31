@@ -76,3 +76,4 @@
 {"name":"validate-Active-High-trim","action":"validate","body":{"title":"   Prepare demo   ","stage":"Active","priority":"High"}}
 {"name":"validate-Active-High-maximum","action":"validate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Active","priority":"High"}}
 {"name":"validate-Active-High-unicode","action":"validate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Active","priority":"High"}}
+{"name":"validate-Active-High-punctuation","action":"validate","body":{"title":"Sam's <release> & QA","stage":"Active","priority":"High"}}
