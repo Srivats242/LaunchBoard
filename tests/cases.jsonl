@@ -174,3 +174,4 @@
 {"name":"isolate-Done-Low-punctuation","action":"isolate","body":{"title":"Sam's <release> & QA","stage":"Done","priority":"Low"}}
 {"name":"isolate-Done-Low-minimum","action":"isolate","body":{"title":"A","stage":"Done","priority":"Low"}}
 {"name":"validate-Done-Low-trim","action":"validate","body":{"title":"   Prepare demo   ","stage":"Done","priority":"Low"}}
+{"name":"validate-Done-Low-maximum","action":"validate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Done","priority":"Low"}}
