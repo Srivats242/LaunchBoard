@@ -1,34 +1,98 @@
 # LaunchBoard
 
-**[Live demo on Render](https://launchboard-2wk7.onrender.com/)** · [GitHub Pages backup](https://srivats242.github.io/LaunchBoard/)
+**[Live demo on Render](https://launchboard-2wk7.onrender.com/)** · [GitHub Pages backup](https://srivats242.github.io/LaunchBoard/) · [Test runs](https://github.com/Srivats242/LaunchBoard/actions/workflows/check.yml) · [Interactive API](https://launchboard-2wk7.onrender.com/api/docs)
 
-Try the guest board or sign in for a separate workspace. Use demo data only. The server can reset accounts and tasks when it restarts. The backup saves guest tasks in the current tab.
+LaunchBoard gives a small release team a board anyone can try and a separate task list for each signed-in user. **Guest tasks stay in one browser tab.** Signing in switches the same React interface to an owner-scoped FastAPI service backed by SQLite.
 
-The free Render service may take about a minute to wake up. Use the backup for immediate access.
+[![The sample board has two tasks in Backlog, one Active and one Done.](media/example.svg)](https://launchboard-2wk7.onrender.com/)
 
-Plan a release with a React board. Add tasks, filter by title, edit names and move tasks through Backlog, Active and Done.
+## Try both workspaces
 
-## How it works
+1. In a fresh guest tab, find **Write release notes** and change its stage to **Done**. Completion moves from **1 of 4** to **2 of 4**. Search for `mobile`. The board shows one matching task and the progress bar still describes all four.
+2. On Render, select **Create account** and register with a fictional username and a unique demo password. The new workspace starts empty. Add a high-priority task, change its stage to **Active**, then sign out.
+3. Your guest tasks reappear. Sign back in to see the saved account task. The server associates each task with the active session.
 
-The Python FastAPI service issues opaque bearer credentials and stores token digests with 24-hour expiration in SQLite. Passwords use Argon2. All task reads, updates and deletions are scoped to the signed-in owner. Guest work stays separate. Use fictional data for demos. Before opening registration to production traffic add request throttling, account recovery, backups and abuse controls. The standalone container uses temporary storage. Compose mounts a volume for the database.
+The [backup](https://srivats242.github.io/LaunchBoard/) is guest-only. Render may take about a minute to wake up, and a restart can erase accounts and tasks. Use fictional data.
 
-## Run the full service
+## What happens when a task moves?
 
-Open http://localhost:8513 and select Create account. Choose a 3–32 character username using letters, numbers, dash or underscore and a unique 12–128 character demo password. Sign out and back in to check persistence. Explore /api/docs for account and task routes. To change the bundled UI, run `npm ci` and `npm run build` using Node 22.
-
-```sh
-docker compose up --build
+```mermaid
+flowchart LR
+  UI[React board] --> Mode{Signed in?}
+  Mode -->|No| Tab[Tab session storage]
+  Mode -->|Yes| API[FastAPI]
+  API --> Auth{Valid session?}
+  Auth -->|No| Error[401]
+  Auth -->|Yes| Owner[Resolve owner]
+  Owner --> DB[(SQLite tasks)]
 ```
 
-For a standalone Docker service use the included Dockerfile and expose port 7860. The demo has no paid dependencies.
+The [React client](src.jsx) sends a complete task on each authenticated edit. [FastAPI](main.py) derives the owner from the bearer token, checks the request fields and updates only a row matching **both** task ID and owner. Sending an owner in the request body fails validation.
 
-## Verification
+### Example request
 
-The local run passed 181 tests. To repeat with Python 3.11 in an isolated environment, run the following from this folder.
+Use the [interactive API](https://launchboard-2wk7.onrender.com/api/docs) to inspect request and response shapes. This example uses a placeholder for a token returned by login. Substitute a task ID from the same account.
 
-```sh
-pip install -r requirements.txt pytest httpx
-python -m pytest -q
+```http
+PUT /api/tasks/7 HTTP/1.1
+Authorization: Bearer <session-token>
+Content-Type: application/json
+
+{"title":"Write release notes","priority":"High","stage":"Active"}
 ```
 
-The initial Git history was generated as a single batch with 180 individually committed regression examples. See [case design](tests/README.md).
+| Route | Successful result | Boundary to check |
+| --- | --- | --- |
+| `POST /api/auth/register` | Creates an account and returns a session | Duplicate username returns 409 |
+| `POST /api/auth/login` | Returns a new token and normalized name | Invalid credentials return 401 |
+| `GET /api/tasks` | Lists the current owner’s tasks | Missing or expired session returns 401 |
+| `POST /api/tasks` | Returns the new task and ID with 201 | Empty title or unknown field returns 422 |
+| `PUT /api/tasks/{id}` | Returns the updated task with 200 | Missing or inaccessible ID returns 404 |
+| `DELETE /api/tasks/{id}` | Returns `{"ok":true}` | A repeat deletion returns 404 |
+| `POST /api/logout` | Revokes this session | Reusing the revoked token returns 401 |
+
+### Account and task relationships
+
+```mermaid
+erDiagram
+  USERS ||--o{ SESSIONS : authorizes
+  USERS ||--o{ TASKS : owns
+  USERS {
+    text name PK
+    text password
+  }
+  SESSIONS {
+    text token PK
+    text owner FK
+    integer expires
+  }
+  TASKS {
+    integer id PK
+    text owner FK
+    text title
+    text stage
+    text priority
+  }
+```
+
+Passwords use Argon2. The browser keeps the session token in tab storage. SQLite stores its digest with a 24-hour expiration. The [schema notes](schema.md) explain how multiple sessions relate to a single account.
+
+Usernames allow 3–32 letters, digits, hyphens or underscores. Passwords accept 12–128 characters. A task has a title of up to 120 characters, a stage of Backlog, Active or Done and a priority of Low, Normal or High.
+
+## Run and verify
+
+Run `docker compose up --build` and open [localhost:8513](http://localhost:8513/). [Compose](compose.yaml) mounts a database volume. The [standalone container](Dockerfile) serves port 7860 and uses temporary storage. For UI changes, use Node.js 22 and run `npm ci`, then `npm run build`.
+
+**181 tests passed · 99% statement coverage of `main.py`.** The [API tests](test_board.py) create two accounts in a temporary database. They verify that one user cannot list, edit or delete the other’s tasks. They also exercise registration, validation, stage transitions, renaming and logout.
+
+Before using the service for real team data, add durable storage, backups, account recovery, request throttling and abuse controls.
+
+Run the tests from the repository root in a Python 3.11 virtual environment.
+
+```sh
+python -m pip install -r requirements.txt pytest httpx coverage
+python -m coverage run -m pytest -q
+python -m coverage report --include=main.py
+```
+
+The coverage figure measures executed statements in `main.py` only. The [test data notes](tests/README.md) explain how the examples were generated. The original history was assembled in one batch, including 180 separate regression case commits.
