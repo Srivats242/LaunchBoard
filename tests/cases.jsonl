@@ -171,3 +171,4 @@
 {"name":"isolate-Done-Low-trim","action":"isolate","body":{"title":"   Prepare demo   ","stage":"Done","priority":"Low"}}
 {"name":"isolate-Done-Low-maximum","action":"isolate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Done","priority":"Low"}}
 {"name":"isolate-Done-Low-unicode","action":"isolate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Done","priority":"Low"}}
+{"name":"isolate-Done-Low-punctuation","action":"isolate","body":{"title":"Sam's <release> & QA","stage":"Done","priority":"Low"}}
