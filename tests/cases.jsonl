@@ -165,3 +165,4 @@
 {"name":"move-Done-Low-minimum","action":"move","body":{"title":"A","stage":"Done","priority":"Low"}}
 {"name":"rename-Done-Low-trim","action":"rename","body":{"title":"   Prepare demo   ","stage":"Done","priority":"Low"}}
 {"name":"rename-Done-Low-maximum","action":"rename","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Done","priority":"Low"}}
+{"name":"rename-Done-Low-unicode","action":"rename","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Done","priority":"Low"}}
