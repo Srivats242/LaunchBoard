@@ -15,3 +15,4 @@
 {"name":"isolate-Backlog-High-minimum","action":"isolate","body":{"title":"A","stage":"Backlog","priority":"High"}}
 {"name":"validate-Backlog-High-trim","action":"validate","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"High"}}
 {"name":"validate-Backlog-High-maximum","action":"validate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Backlog","priority":"High"}}
+{"name":"validate-Backlog-High-unicode","action":"validate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"High"}}
