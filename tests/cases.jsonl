@@ -98,3 +98,4 @@
 {"name":"validate-Active-Normal-unicode","action":"validate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Active","priority":"Normal"}}
 {"name":"validate-Active-Normal-punctuation","action":"validate","body":{"title":"Sam's <release> & QA","stage":"Active","priority":"Normal"}}
 {"name":"validate-Active-Normal-minimum","action":"validate","body":{"title":"A","stage":"Active","priority":"Normal"}}
+{"name":"move-Active-Low-trim","action":"move","body":{"title":"   Prepare demo   ","stage":"Active","priority":"Low"}}
