@@ -144,3 +144,4 @@
 {"name":"move-Done-Normal-punctuation","action":"move","body":{"title":"Sam's <release> & QA","stage":"Done","priority":"Normal"}}
 {"name":"move-Done-Normal-minimum","action":"move","body":{"title":"A","stage":"Done","priority":"Normal"}}
 {"name":"rename-Done-Normal-trim","action":"rename","body":{"title":"   Prepare demo   ","stage":"Done","priority":"Normal"}}
+{"name":"rename-Done-Normal-maximum","action":"rename","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Done","priority":"Normal"}}
