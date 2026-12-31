@@ -73,3 +73,4 @@
 {"name":"isolate-Active-High-unicode","action":"isolate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Active","priority":"High"}}
 {"name":"isolate-Active-High-punctuation","action":"isolate","body":{"title":"Sam's <release> & QA","stage":"Active","priority":"High"}}
 {"name":"isolate-Active-High-minimum","action":"isolate","body":{"title":"A","stage":"Active","priority":"High"}}
+{"name":"validate-Active-High-trim","action":"validate","body":{"title":"   Prepare demo   ","stage":"Active","priority":"High"}}
