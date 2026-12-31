@@ -10,3 +10,4 @@
 {"name":"rename-Backlog-High-minimum","action":"rename","body":{"title":"A","stage":"Backlog","priority":"High"}}
 {"name":"isolate-Backlog-High-trim","action":"isolate","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"High"}}
 {"name":"isolate-Backlog-High-maximum","action":"isolate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Backlog","priority":"High"}}
+{"name":"isolate-Backlog-High-unicode","action":"isolate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"High"}}
