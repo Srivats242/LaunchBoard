@@ -152,3 +152,4 @@
 {"name":"isolate-Done-Normal-maximum","action":"isolate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Done","priority":"Normal"}}
 {"name":"isolate-Done-Normal-unicode","action":"isolate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Done","priority":"Normal"}}
 {"name":"isolate-Done-Normal-punctuation","action":"isolate","body":{"title":"Sam's <release> & QA","stage":"Done","priority":"Normal"}}
+{"name":"isolate-Done-Normal-minimum","action":"isolate","body":{"title":"A","stage":"Done","priority":"Normal"}}
