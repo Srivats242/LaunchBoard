@@ -42,3 +42,4 @@
 {"name":"move-Backlog-Low-maximum","action":"move","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Backlog","priority":"Low"}}
 {"name":"move-Backlog-Low-unicode","action":"move","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"Low"}}
 {"name":"move-Backlog-Low-punctuation","action":"move","body":{"title":"Sam's <release> & QA","stage":"Backlog","priority":"Low"}}
+{"name":"move-Backlog-Low-minimum","action":"move","body":{"title":"A","stage":"Backlog","priority":"Low"}}
