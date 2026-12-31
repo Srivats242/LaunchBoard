@@ -58,3 +58,4 @@
 {"name":"validate-Backlog-Low-unicode","action":"validate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"Low"}}
 {"name":"validate-Backlog-Low-punctuation","action":"validate","body":{"title":"Sam's <release> & QA","stage":"Backlog","priority":"Low"}}
 {"name":"validate-Backlog-Low-minimum","action":"validate","body":{"title":"A","stage":"Backlog","priority":"Low"}}
+{"name":"move-Active-High-trim","action":"move","body":{"title":"   Prepare demo   ","stage":"Active","priority":"High"}}
