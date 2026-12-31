@@ -24,3 +24,4 @@
 {"name":"move-Backlog-Normal-punctuation","action":"move","body":{"title":"Sam's <release> & QA","stage":"Backlog","priority":"Normal"}}
 {"name":"move-Backlog-Normal-minimum","action":"move","body":{"title":"A","stage":"Backlog","priority":"Normal"}}
 {"name":"rename-Backlog-Normal-trim","action":"rename","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"Normal"}}
+{"name":"rename-Backlog-Normal-maximum","action":"rename","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Backlog","priority":"Normal"}}
