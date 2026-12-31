@@ -59,3 +59,4 @@
 {"name":"validate-Backlog-Low-punctuation","action":"validate","body":{"title":"Sam's <release> & QA","stage":"Backlog","priority":"Low"}}
 {"name":"validate-Backlog-Low-minimum","action":"validate","body":{"title":"A","stage":"Backlog","priority":"Low"}}
 {"name":"move-Active-High-trim","action":"move","body":{"title":"   Prepare demo   ","stage":"Active","priority":"High"}}
+{"name":"move-Active-High-maximum","action":"move","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Active","priority":"High"}}
