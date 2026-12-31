@@ -95,3 +95,4 @@
 {"name":"isolate-Active-Normal-minimum","action":"isolate","body":{"title":"A","stage":"Active","priority":"Normal"}}
 {"name":"validate-Active-Normal-trim","action":"validate","body":{"title":"   Prepare demo   ","stage":"Active","priority":"Normal"}}
 {"name":"validate-Active-Normal-maximum","action":"validate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Active","priority":"Normal"}}
+{"name":"validate-Active-Normal-unicode","action":"validate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Active","priority":"Normal"}}
