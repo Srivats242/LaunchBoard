@@ -109,3 +109,4 @@
 {"name":"rename-Active-Low-punctuation","action":"rename","body":{"title":"Sam's <release> & QA","stage":"Active","priority":"Low"}}
 {"name":"rename-Active-Low-minimum","action":"rename","body":{"title":"A","stage":"Active","priority":"Low"}}
 {"name":"isolate-Active-Low-trim","action":"isolate","body":{"title":"   Prepare demo   ","stage":"Active","priority":"Low"}}
+{"name":"isolate-Active-Low-maximum","action":"isolate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Active","priority":"Low"}}
