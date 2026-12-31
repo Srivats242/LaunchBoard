@@ -102,3 +102,4 @@
 {"name":"move-Active-Low-maximum","action":"move","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Active","priority":"Low"}}
 {"name":"move-Active-Low-unicode","action":"move","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Active","priority":"Low"}}
 {"name":"move-Active-Low-punctuation","action":"move","body":{"title":"Sam's <release> & QA","stage":"Active","priority":"Low"}}
+{"name":"move-Active-Low-minimum","action":"move","body":{"title":"A","stage":"Active","priority":"Low"}}
