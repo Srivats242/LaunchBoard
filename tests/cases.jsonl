@@ -106,3 +106,4 @@
 {"name":"rename-Active-Low-trim","action":"rename","body":{"title":"   Prepare demo   ","stage":"Active","priority":"Low"}}
 {"name":"rename-Active-Low-maximum","action":"rename","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Active","priority":"Low"}}
 {"name":"rename-Active-Low-unicode","action":"rename","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Active","priority":"Low"}}
+{"name":"rename-Active-Low-punctuation","action":"rename","body":{"title":"Sam's <release> & QA","stage":"Active","priority":"Low"}}
