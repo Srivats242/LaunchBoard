@@ -159,3 +159,4 @@
 {"name":"validate-Done-Normal-punctuation","action":"validate","body":{"title":"Sam's <release> & QA","stage":"Done","priority":"Normal"}}
 {"name":"validate-Done-Normal-minimum","action":"validate","body":{"title":"A","stage":"Done","priority":"Normal"}}
 {"name":"move-Done-Low-trim","action":"move","body":{"title":"   Prepare demo   ","stage":"Done","priority":"Low"}}
+{"name":"move-Done-Low-maximum","action":"move","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Done","priority":"Low"}}
