@@ -90,3 +90,4 @@
 {"name":"rename-Active-Normal-minimum","action":"rename","body":{"title":"A","stage":"Active","priority":"Normal"}}
 {"name":"isolate-Active-Normal-trim","action":"isolate","body":{"title":"   Prepare demo   ","stage":"Active","priority":"Normal"}}
 {"name":"isolate-Active-Normal-maximum","action":"isolate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Active","priority":"Normal"}}
+{"name":"isolate-Active-Normal-unicode","action":"isolate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Active","priority":"Normal"}}
