@@ -158,3 +158,4 @@
 {"name":"validate-Done-Normal-unicode","action":"validate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Done","priority":"Normal"}}
 {"name":"validate-Done-Normal-punctuation","action":"validate","body":{"title":"Sam's <release> & QA","stage":"Done","priority":"Normal"}}
 {"name":"validate-Done-Normal-minimum","action":"validate","body":{"title":"A","stage":"Done","priority":"Normal"}}
+{"name":"move-Done-Low-trim","action":"move","body":{"title":"   Prepare demo   ","stage":"Done","priority":"Low"}}
