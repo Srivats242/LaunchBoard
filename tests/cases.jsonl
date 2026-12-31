@@ -129,3 +129,4 @@
 {"name":"rename-Done-High-punctuation","action":"rename","body":{"title":"Sam's <release> & QA","stage":"Done","priority":"High"}}
 {"name":"rename-Done-High-minimum","action":"rename","body":{"title":"A","stage":"Done","priority":"High"}}
 {"name":"isolate-Done-High-trim","action":"isolate","body":{"title":"   Prepare demo   ","stage":"Done","priority":"High"}}
+{"name":"isolate-Done-High-maximum","action":"isolate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Done","priority":"High"}}
