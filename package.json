@@ -1,0 +1,19 @@
+{
+  "name": "launchboard",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "python -m pytest",
+    "build": "esbuild src.jsx --bundle --minify --outfile=docs/board.js"
+  },
+  "keywords": [],
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  },
+  "private": "true"
+}
