@@ -140,3 +140,4 @@
 {"name":"validate-Done-High-minimum","action":"validate","body":{"title":"A","stage":"Done","priority":"High"}}
 {"name":"move-Done-Normal-trim","action":"move","body":{"title":"   Prepare demo   ","stage":"Done","priority":"Normal"}}
 {"name":"move-Done-Normal-maximum","action":"move","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Done","priority":"Normal"}}
+{"name":"move-Done-Normal-unicode","action":"move","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Done","priority":"Normal"}}
