@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8513:7860"
+    environment:
+      BOARD_DB: /home/runner/data/board.sqlite3
+    volumes:
+      - board:/home/runner/data
+volumes:
+  board:
