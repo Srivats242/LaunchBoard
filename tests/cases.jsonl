@@ -156,3 +156,4 @@
 {"name":"validate-Done-Normal-trim","action":"validate","body":{"title":"   Prepare demo   ","stage":"Done","priority":"Normal"}}
 {"name":"validate-Done-Normal-maximum","action":"validate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Done","priority":"Normal"}}
 {"name":"validate-Done-Normal-unicode","action":"validate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Done","priority":"Normal"}}
+{"name":"validate-Done-Normal-punctuation","action":"validate","body":{"title":"Sam's <release> & QA","stage":"Done","priority":"Normal"}}
