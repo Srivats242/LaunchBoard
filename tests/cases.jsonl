@@ -8,3 +8,4 @@
 {"name":"rename-Backlog-High-unicode","action":"rename","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"High"}}
 {"name":"rename-Backlog-High-punctuation","action":"rename","body":{"title":"Sam's <release> & QA","stage":"Backlog","priority":"High"}}
 {"name":"rename-Backlog-High-minimum","action":"rename","body":{"title":"A","stage":"Backlog","priority":"High"}}
+{"name":"isolate-Backlog-High-trim","action":"isolate","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"High"}}
