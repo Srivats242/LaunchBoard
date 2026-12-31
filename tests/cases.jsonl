@@ -33,3 +33,4 @@
 {"name":"isolate-Backlog-Normal-unicode","action":"isolate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"Normal"}}
 {"name":"isolate-Backlog-Normal-punctuation","action":"isolate","body":{"title":"Sam's <release> & QA","stage":"Backlog","priority":"Normal"}}
 {"name":"isolate-Backlog-Normal-minimum","action":"isolate","body":{"title":"A","stage":"Backlog","priority":"Normal"}}
+{"name":"validate-Backlog-Normal-trim","action":"validate","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"Normal"}}
