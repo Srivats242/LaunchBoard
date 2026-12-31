@@ -20,3 +20,4 @@
 {"name":"validate-Backlog-High-minimum","action":"validate","body":{"title":"A","stage":"Backlog","priority":"High"}}
 {"name":"move-Backlog-Normal-trim","action":"move","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"Normal"}}
 {"name":"move-Backlog-Normal-maximum","action":"move","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Backlog","priority":"Normal"}}
+{"name":"move-Backlog-Normal-unicode","action":"move","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"Normal"}}
