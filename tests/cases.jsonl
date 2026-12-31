@@ -55,3 +55,4 @@
 {"name":"isolate-Backlog-Low-minimum","action":"isolate","body":{"title":"A","stage":"Backlog","priority":"Low"}}
 {"name":"validate-Backlog-Low-trim","action":"validate","body":{"title":"   Prepare demo   ","stage":"Backlog","priority":"Low"}}
 {"name":"validate-Backlog-Low-maximum","action":"validate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Backlog","priority":"Low"}}
+{"name":"validate-Backlog-Low-unicode","action":"validate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Backlog","priority":"Low"}}
