@@ -70,3 +70,4 @@
 {"name":"rename-Active-High-minimum","action":"rename","body":{"title":"A","stage":"Active","priority":"High"}}
 {"name":"isolate-Active-High-trim","action":"isolate","body":{"title":"   Prepare demo   ","stage":"Active","priority":"High"}}
 {"name":"isolate-Active-High-maximum","action":"isolate","body":{"title":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","stage":"Active","priority":"High"}}
+{"name":"isolate-Active-High-unicode","action":"isolate","body":{"title":"R\u00e9vision \u6771\u4eac","stage":"Active","priority":"High"}}
