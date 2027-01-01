@@ -2,15 +2,20 @@
 
 **[Live demo on Render](https://launchboard-2wk7.onrender.com/)** · [GitHub Pages backup](https://srivats242.github.io/LaunchBoard/) · [Test runs](https://github.com/Srivats242/LaunchBoard/actions/workflows/check.yml) · [Interactive API](https://launchboard-2wk7.onrender.com/api/docs)
 
-LaunchBoard gives a small release team a board anyone can try and a separate task list for each signed-in user. **Guest tasks stay in one browser tab.** Signing in switches the same React interface to an owner-scoped FastAPI service backed by SQLite.
+LaunchBoard is a personal task board for planning a software release. Try it as a guest without signing in. Each demo account has its own separate board. Guest tasks stay in the current tab and never transfer to an account.
 
 [![The sample board has two tasks in Backlog, one Active and one Done.](media/example.svg)](https://launchboard-2wk7.onrender.com/)
 
-## Try both workspaces
+## Try the guest board
 
-1. In a fresh guest tab, find **Write release notes** and change its stage to **Done**. Completion moves from **1 of 4** to **2 of 4**. Search for `mobile`. The board shows one matching task and the progress bar still describes all four.
-2. On Render, select **Create account** and register with a fictional username and a unique demo password. The new workspace starts empty. Add a high-priority task, change its stage to **Active**, then sign out.
-3. Your guest tasks reappear. Sign back in to see the saved account task. The server associates each task with the active session.
+**Backlog** holds tasks you plan to do, **Active** holds work in progress and **Done** holds completed work. Use the stage menu on a task to move it between columns. Priority is a separate setting that indicates urgency.
+
+In a fresh guest tab, find **Write release notes** and change its stage to **Done**. Completion moves from **1 of 4** to **2 of 4**. Search for `mobile`. The board shows one matching task and the progress bar still describes all four.
+
+## Optional account demo
+
+1. On Render, select **Create account** and register with a fictional username and a unique demo password. The new workspace starts empty. Add a high-priority task, change its stage to **Active**, then sign out.
+2. Your guest tasks reappear. Sign back in to see the saved account task. The server associates each task with the active session.
 
 The [backup](https://srivats242.github.io/LaunchBoard/) is guest-only. Render may take about a minute to wake up, and a restart can erase accounts and tasks. Use fictional data.
 
@@ -27,9 +32,11 @@ flowchart LR
   Owner --> DB[(SQLite tasks)]
 ```
 
-The [React client](src.jsx) sends a complete task on each authenticated edit. [FastAPI](main.py) derives the owner from the bearer token, checks the request fields and updates only a row matching **both** task ID and owner. Sending an owner in the request body fails validation.
+A session token is the temporary credential that identifies the signed-in user. Keep it private. The [React client](src.jsx) sends a complete task on each authenticated edit. [FastAPI](main.py) derives the owner from the bearer token, checks the request fields and updates only a row matching **both** task ID and owner. Sending an owner in the request body fails validation.
 
 ### Example request
+
+This section is for developers testing the service directly. The browser handles these requests automatically.
 
 Use the [interactive API](https://launchboard-2wk7.onrender.com/api/docs) to inspect request and response shapes. This example uses a placeholder for a token returned by login. Substitute a task ID from the same account.
 
@@ -52,6 +59,8 @@ Content-Type: application/json
 | `POST /api/logout` | Revokes this session | Reusing the revoked token returns 401 |
 
 ### Account and task relationships
+
+One user can own many tasks and have several active sign-ins. Each task belongs to exactly one user. Signing out ends only the current session.
 
 ```mermaid
 erDiagram
